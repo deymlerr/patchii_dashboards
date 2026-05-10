@@ -1,0 +1,313 @@
+/* Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cal Sans", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('./images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.wrapper {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 40px;
+    font-size: 18px;
+    color: #fff;
+    padding: 0 45px 0 20px;
+    line-height: 50px;
+}
+
+.input-box input::placeholder {
+    color: #fff;
+}
+
+.input-box box-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.wrapper .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input {
+    accent-color: #fff;
+    margin-right: 3px;
+}
+
+.remember-forgot a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.wrapper button {
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+}
+
+.or-divider {
+    text-align: center;
+    margin: 20px 0;
+    position: relative;
+}
+
+.or-divider span {
+    background: transparent;
+    padding: 0 10px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.or-divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+.google-btn box-icon {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.wrapper .register-link {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 14.5px;
+    margin-top: 20px 0 15px;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+
+
+/* Dashboard */
+
+body.dashboard-page {
+    background: url('./images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: black;
+}
+
+body.dashboard-page .container-fluid {
+    padding: 1.5rem;
+    max-width: 1200px;
+    margin: 1.5rem auto;
+    background: rgba(15, 23, 42, 0.72);
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    border-radius: 1.25rem;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+body.dashboard-page .row.g-0 {
+    min-height: auto;
+}
+
+body.dashboard-page aside.bg-dark {
+    background: rgba(255, 255, 255, 0.06) !important;
+    min-height: auto;
+    border-right: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 1.5rem 1rem;
+    border-radius: 1rem;
+}
+
+body.dashboard-page aside.bg-dark .nav-link {
+    color: black;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+body.dashboard-page aside.bg-dark .nav-link:hover,
+body.dashboard-page aside.bg-dark .nav-link.active {
+    background: rgba(255, 255, 255, 0.12);
+    color: black;
+}
+
+body.dashboard-page main {
+    padding: 1.5rem;
+}
+
+body.dashboard-page .card {
+    background: rgba(255, 255, 255, 0.05);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+body.dashboard-page .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 36px rgba(15, 23, 42, 0.2);
+}
+
+body.dashboard-page .card h5,
+body.dashboard-page .card h6 {
+    color: black;
+}
+
+body.dashboard-page .card h3 {
+    color: black;
+}
+
+body.dashboard-page .card p,
+body.dashboard-page .card ul li {
+    color: black;
+}
+
+body.dashboard-page .btn-group .btn.active,
+body.dashboard-page .btn-group .btn:focus {
+    border-color: #6b7280;
+}
+
+body.dashboard-page .badge {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+@media (max-width: 991.98px) {
+    body.dashboard-page .row.g-0 {
+        min-height: auto;
+    }
+
+    body.dashboard-page aside.bg-dark {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 767.98px) {
+    body.dashboard-page aside.bg-dark {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #1f2937;
+    }
+
+    body.dashboard-page aside.bg-dark .nav.flex-column {
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    body.dashboard-page aside.bg-dark .nav-link {
+        flex: 1 1 calc(50% - 0.5rem);
+        text-align: center;
+    }
+
+    body.dashboard-page main {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    body.dashboard-page aside.bg-dark .nav-link {
+        flex: 0 0 100%;
+    }
+
+    body.dashboard-page main {
+        padding: 0.75rem;
+    }
+}
+
+.logout-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: #dc3545;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.logout-btn:hover {
+  background-color: #bb2d3b;
+}
+
+.logout-btn:active {
+  transform: scale(0.96);
+}
+
