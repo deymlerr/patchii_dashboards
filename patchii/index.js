@@ -37,6 +37,9 @@ app.use(passport.session());
 
 app.use(cors(corsOptions));
 
+// Serve static files from the current directory
+app.use(express.static('.'));
+
 // User auth and profile routes live under /users (see routes/user.js).
 app.use("/users", userRoutes);
 

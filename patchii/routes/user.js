@@ -23,7 +23,7 @@ router.get("/google/callback",
 		failureRedirect: "/users/failed",
 	}),
 	function (req, res){
-		res.redirect("/users/success")
+		res.redirect("/dashboards.html")
 	}
 )
 
