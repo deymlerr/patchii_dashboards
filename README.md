@@ -1,1 +1,13 @@
-# patchii_dashboards
+## SETUP
+- **1. Download the following:**
+    - Node.js (https://nodejs.org/en/download)
+    - Git (https://git-scm.com/install/windows)
+- **2. Setup MongoDB Atlas (A stable net is REQUIRED)**
+    - Visit MongoDB Atlas (https://account.mongodb.com/account/login)
+    - Sign In
+- **3. Inside patchii folder**
+    - Right click and Git Bash here (It may be under Show More Options)
+- **4. Run the following line in the git terminal**
+    - npm install
+    - nodemon index.js
+- **5. I will send an additional file to your groupmate, wait for her to send it to you. I intentionally didn't include it in my repo for security purposes.**
